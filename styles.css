@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.uno,
+.dos,
+.tres,
+.cuatro,
+.cinco,
+.seis,
+.siete,
+.ocho,
+.nueve,
+.diez {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.uno {
+    background-color: #008080;
+}
+
+.dos {
+    background-color: green;
+}
+
+.tres {
+    background-color: #2E8B57;
+}
+
+.cuatro {
+    background-color: #F0E68C;
+}
+
+.cinco {
+    background-color: #8FBC8F;
+}
+
+.seis {
+    background-color: #BDB76B;
+}
+
+.siete {
+    background-color: #006400;
+}
+
+.ocho {
+    background-color: #5F9EA0;
+}
+
+.nueve {
+    background-color: #7FFFD4;
+}
+
+.diez {
+    background-color: #BDB76B;
+}
